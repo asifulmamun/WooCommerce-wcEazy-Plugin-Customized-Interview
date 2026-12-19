@@ -1,4 +1,5 @@
 <?php
+defined( 'ABSPATH' ) || exit; // Block direct access.
 
 $wceazy_address_book_settings = get_option('wceazy_address_book_settings', False);
 $wceazy_ab_settings = $wceazy_address_book_settings ? json_decode($wceazy_address_book_settings, true) : array();

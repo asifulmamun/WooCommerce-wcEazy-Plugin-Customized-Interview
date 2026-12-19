@@ -1,4 +1,5 @@
 <?php
+defined( 'ABSPATH' ) || exit; // Block direct access.
 
 $wceazy_product_sticky_bar_settings = get_option('wceazy_product_sticky_bar_settings', False);
 $wceazy_psb_settings = $wceazy_product_sticky_bar_settings ? json_decode($wceazy_product_sticky_bar_settings, true) : array();

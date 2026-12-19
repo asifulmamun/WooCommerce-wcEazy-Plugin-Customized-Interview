@@ -1,4 +1,5 @@
 <?php
+defined( 'ABSPATH' ) || exit; // Block direct access.
 
 $wceazy_pdf_invoice_settings = get_option('wceazy_pdf_invoice_settings', False);
 $wceazy_pi_settings = $wceazy_pdf_invoice_settings ? json_decode($wceazy_pdf_invoice_settings, true) : array();

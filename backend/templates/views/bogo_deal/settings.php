@@ -1,3 +1,4 @@
+<?php defined( 'ABSPATH' ) || exit; // Block direct access. ?>
 <div id="wceazy_bogo_deal">
 
 

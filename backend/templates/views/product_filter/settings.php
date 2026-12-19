@@ -1,4 +1,5 @@
 <?php
+defined( 'ABSPATH' ) || exit; // Block direct access.
 
 $wceazy_product_filter_settings = get_option('wceazy_product_filter_settings', False);
 $wceazy_pf_settings = $wceazy_product_filter_settings ? json_decode($wceazy_product_filter_settings, true) : array();

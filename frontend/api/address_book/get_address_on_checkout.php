@@ -1,4 +1,5 @@
 <?php
+defined( 'ABSPATH' ) || exit; // Block direct access.
 
 $result = array();
 //$this->base_client->address_book->utils->

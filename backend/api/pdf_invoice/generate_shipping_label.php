@@ -1,4 +1,5 @@
 <?php
+defined( 'ABSPATH' ) || exit; // Block direct access.
 
 /* Check if user has manage option capabilities */
 if (current_user_can ('manage_options')) {

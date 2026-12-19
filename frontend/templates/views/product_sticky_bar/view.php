@@ -1,4 +1,5 @@
 <?php
+defined( 'ABSPATH' ) || exit; // Block direct access.
 if (is_product ()) {
     $product = wc_get_product ();
 } else {

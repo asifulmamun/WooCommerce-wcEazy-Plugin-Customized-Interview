@@ -1,3 +1,4 @@
+<?php defined( 'ABSPATH' ) || exit; // Block direct access. ?>
 <style>
     .wceazy-url-coupon-admin-tab .wceazy-tab-info h3{
         padding: 0 10px;

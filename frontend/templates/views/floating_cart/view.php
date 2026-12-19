@@ -1,4 +1,5 @@
 <?php
+defined( 'ABSPATH' ) || exit; // Block direct access.
 
 $wceazy_floating_cart_settings = get_option('wceazy_floating_cart_settings', False);
 $wceazy_fc_settings = $wceazy_floating_cart_settings ? json_decode($wceazy_floating_cart_settings, true) : array();

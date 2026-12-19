@@ -1,4 +1,5 @@
 <?php
+defined( 'ABSPATH' ) || exit; // Block direct access.
 
 
 $wceazy_one_click_checkout_settings = get_option('wceazy_one_click_checkout_settings', False);

@@ -1,4 +1,5 @@
 <?php
+defined( 'ABSPATH' ) || exit; // Block direct access.
 
 $product_id = apply_filters('woocommerce_add_to_cart_product_id', absint($_POST['product_id']));
 $quantity = empty($_POST['quantity']) ? 1 : wc_stock_amount($_POST['quantity']);

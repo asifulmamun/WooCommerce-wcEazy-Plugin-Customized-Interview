@@ -1,3 +1,4 @@
+<?php defined( 'ABSPATH' ) || exit; // Block direct access. ?>
 <div class="wceazy-main">
     <div class="wceazy-container">
 
