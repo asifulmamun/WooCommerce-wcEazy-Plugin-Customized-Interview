@@ -202,7 +202,7 @@ if (!class_exists('WcEazyAdmin')) {
                 /* ======== Product Filter ========== */
                 if($this->settings->getModuleStatus("product_filter")){
                     wp_enqueue_style('wceazy-admin-module-product-filter', WCEAZY_CSS_DIR.'product_filter/admin_main.css', array(), WCEAZY_VERSION);
-                    wp_enqueue_script( 'wceazy-admin-module-product-filter', WCEAZY_JS_DIR.'product_filter/admin_main.js', array('jquery'), WCEAZY_VERSION );
+                    wp_enqueue_script( 'wceazy-admin-module-product-filter', WCEAZY_JS_DIR.'product_filter/admin_main.js', array('jquery', 'jquery-ui-sortable'), WCEAZY_VERSION );
                 }
             }
         }

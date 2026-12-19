@@ -47,7 +47,7 @@ var wceazy_seq_temp = null;
 (function($) {
   $(function() {
 
-    if (getCustomOrder === null || getCustomOrder === undefined) {
+    if (typeof getCustomOrder === 'undefined' || getCustomOrder === null) {
       // if default not found
       var customOrder = {
         'search': 1,
@@ -63,6 +63,7 @@ var wceazy_seq_temp = null;
 
 
     var sortableList = $("#sortable");
+    if (!sortableList.length || typeof sortableList.sortable !== 'function') { wceazy_seq_temp = customOrder; return; }
 
     // Get the list items and sort them based on the customOrder values
     var items = sortableList.children('li').detach().toArray();
